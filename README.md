@@ -83,18 +83,6 @@ terraform apply \
   -var='execution_nonce=preview-filtered-1'
 ```
 
-## Git setup and push
-
-Your home directory is already a Git repo, so this folder should be initialized as its own repo before pushing:
-
-```bash
-git init -b main
-git add .
-git commit -m "Add safer Terraform workflow for deleting disabled service account keys"
-git remote add origin <your-repo-url>
-git push -u origin main
-```
-
 ## Safety notes
 
 - Keep `dry_run = true` for the first execution in every project.
