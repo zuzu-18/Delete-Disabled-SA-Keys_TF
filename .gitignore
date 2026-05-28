@@ -1,0 +1,12 @@
+.DS_Store
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.auto.tfvars
+crash.log
+crash.*.log
+deleted_keys.log
+logs/
+terraform.tfplan

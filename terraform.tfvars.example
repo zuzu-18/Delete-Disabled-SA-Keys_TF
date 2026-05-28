@@ -1,0 +1,7 @@
+project_id                    = "your-gcp-project-id"
+enable_deletion               = false
+dry_run                       = true
+include_service_account_regex = ".*"
+exclude_service_account_regex = ""
+execution_nonce               = "2026-05-28-preview"
+log_file                      = "logs/deleted_keys.log"
